@@ -147,3 +147,26 @@ Follow these steps to run the application locally on your simulator/device:
     ```bash
     flutter run
     ```
+
+
+  
+## Screenshots of project
+
+<img width="106" height="222" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-22 at 12 58 33" src="https://github.com/user-attachments/assets/3afe73a1-4584-4dce-a8f1-9e86bf8b4aa3" />
+
+<img width="106" height="222" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-22 at 12 56 29" src="https://github.com/user-attachments/assets/967fc536-4a39-4d31-8346-c97e1ee523c4" />
+
+<img width="106" height="222" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-22 at 13 00 22" src="https://github.com/user-attachments/assets/090c0e89-d129-4c58-9c86-78f4f05cd662" />
+
+<img width="106" height="222" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-22 at 13 00 47" src="https://github.com/user-attachments/assets/87720297-0182-4067-ba4c-6e8b8de24340" />
+
+<img width="106" height="222" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-22 at 13 01 43" src="https://github.com/user-attachments/assets/307e8bc0-6787-4c9f-9b18-8a4aad4f07da" />
+
+<img width="106" height="222" alt="Simulator Screenshot - iPhone 17 Pro - 2026-06-22 at 13 02 23" src="https://github.com/user-attachments/assets/e783c492-1987-4628-8a61-8f1284211185" />
+
+
+
+
+
+
+
